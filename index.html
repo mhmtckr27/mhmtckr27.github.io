@@ -89,14 +89,16 @@
             Unity and Unreal Engine.
           </p>
           <p>
-            At Narcade I spent four and a half years on casual puzzle games for
-            mobile: gameplay features for bubble shooter, merge and match-3
-            titles, a tutorial framework that every game in the studio adopted,
-            and performance work on match-3 hot paths. I also wrote Narmun, a QA
-            tool that plays up to 10 builds of the game in parallel and catches
+            At Narcade I spent four and a half years on live casual puzzle games
+            for mobile (bubble shooter, merge and match-3), with over 5 million
+            downloads and around 100K daily players combined. I built gameplay
+            features, a tutorial framework that every game in the studio
+            adopted, and a dynamic difficulty system that raised the games'
+            revenue by 50 to 100%. I also made the match-3 hot paths
+            allocation-free and wrote Monkey Tester, a playtesting tool that
+            runs up to 10 builds of the game in parallel with bots and catches
             uncompletable levels before release. Before that I built the lobby
-            and multiplayer systems of a PC MOBA in Unreal Engine 4 at Funmoth
-            Games.
+            system of a PC MOBA in Unreal Engine 4 at Funmoth Games.
           </p>
           <p>
             Outside of work I make my own games and Unity tools: an open-source
@@ -108,16 +110,24 @@
 
         <dl class="facts">
           <div>
-            <dt>Languages</dt>
-            <dd>C#, C/C++, Java, Python</dd>
-          </div>
-          <div>
-            <dt>Engines and tools</dt>
-            <dd>Unity, Unreal Engine, Git</dd>
+            <dt>Unity / C# architecture</dt>
+            <dd>UPM packages, Assembly Definitions, Zenject, UniTask, Addressables, AssetBundles, URP</dd>
           </div>
           <div>
             <dt>Focus</dt>
             <dd>Gameplay programming and systems, tools programming, rendering and performance optimization, mobile (iOS / Android)</dd>
+          </div>
+          <div>
+            <dt>Live ops and analytics</dt>
+            <dd>A/B testing, Firebase (Remote Config, Analytics), AppsFlyer</dd>
+          </div>
+          <div>
+            <dt>Engines and tools</dt>
+            <dd>Unity, Unreal Engine, Git (Git Flow), GitHub Actions, Codemagic (CI/CD)</dd>
+          </div>
+          <div>
+            <dt>Languages</dt>
+            <dd>C#, C/C++, Java, Python</dd>
           </div>
           <div>
             <dt>Education</dt>
@@ -250,10 +260,17 @@
         <div class="job__body">
           <h3>Game Developer <span class="job__at">Narcade · Istanbul</span></h3>
           <ul>
-            <li>Developed and maintained gameplay features and systems for several casual puzzle games (bubble shooter, merge and blast, match-3) in Unity and C#.</li>
+            <li>Developed and maintained gameplay features and systems for live casual puzzle games (bubble shooter, merge and blast, match-3) with 5M+ downloads and approximately 100K combined daily active users, in Unity and C#.</li>
+            <li>Optimized match-3 gameplay on mobile by profiling CPU hot paths (match detection, cascades, board gravity and stabilization, hint calculation, no-moves-left detection) and making them allocation-free with pre-warmed object pools, struct-based data, cached collections and LINQ-free code.</li>
+            <li>Created Monkey Tester, an automated playtesting tool (WPF, TCP) that runs up to 10 parallel game builds at a configurable timescale, with bots playing moves from the game's hint system in configurable playstyles, to catch hard-to-reproduce bugs and uncompletable levels before release.</li>
+            <li>Designed and built a dynamic difficulty system that adapts levels to player performance before and during play, tuned through Firebase Remote Config A/B tests and Monkey Tester simulations. It increased the games' revenue by 50 to 100%.</li>
+            <li>Built a remote level override system that serves encrypted, versioned level JSON from DigitalOcean for individual levels and falls back to the in-build version when no override exists, so broken or unbalanced levels can be fixed without an app update or a new asset bundle.</li>
+            <li>Packaged shared gameplay, the tutorial framework and other core systems as UPM packages, so every game on the same core gets bug fixes and improvements from a single source.</li>
+            <li>Migrated gameplay async code from coroutines to UniTask, reducing allocations and adding proper cancellation and cleaner error handling.</li>
+            <li>Led the migration of the gameplay systems from singletons to dependency injection with Zenject.</li>
             <li>Designed and built the studio's shared tutorial framework, adopted across all games and features.</li>
-            <li>Optimized match-3 gameplay on mobile by profiling, cutting CPU cost in hot paths and lowering memory usage.</li>
-            <li>Created Narmun, an automated QA tool (WPF, TCP) that launches and drives up to 10 parallel Windows builds of the match-3 game at a configurable timescale and playstyle. It found hard-to-reproduce bugs and uncompletable levels before release.</li>
+            <li>Built a Windows build pipeline on Codemagic (CI/CD) to supply Monkey Tester with fresh builds, and maintained the Android and iOS pipelines.</li>
+            <li>Collaborated with developers, designers and QA in a Git Flow workflow with code reviews and GitHub Actions automation.</li>
           </ul>
           <dl class="shipped">
             <dt>Shipped titles</dt>
@@ -286,8 +303,7 @@
         <div class="job__body">
           <h3>Game Developer <span class="job__at">Funmoth Games · Istanbul</span></h3>
           <ul>
-            <li>Developed multiplayer systems for a PC MOBA in Unreal Engine 4.</li>
-            <li>Designed and implemented the game's lobby system end to end.</li>
+            <li>Designed and implemented a lobby system for a PC MOBA end to end, using the PlayFab SDK and Unreal Engine 4.</li>
             <li>Wrote server-side PlayFab scripts and connected them to the game client through the PlayFab SDK.</li>
           </ul>
         </div>
@@ -298,7 +314,7 @@
         <div class="job__body">
           <h3>Game Developer Intern <span class="job__at">Funmoth Games · Istanbul</span></h3>
           <ul>
-            <li>Onboarded onto a UE4 codebase: engine architecture, project structure, and the PlayFab SDK with its UE4 integration.</li>
+            <li>Onboarded onto an Unreal Engine 4 codebase, learning the engine architecture, project structure and the PlayFab SDK.</li>
           </ul>
         </div>
       </article>
