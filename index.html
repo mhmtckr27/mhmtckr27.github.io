@@ -135,8 +135,16 @@
         <div class="project__media">
           <a class="video" href="https://youtu.be/vp9XhYsEKTw" target="_blank" rel="noopener" data-youtube="vp9XhYsEKTw" data-title="Shred-A-Bunch! Steam Next Fest trailer">
             <img src="assets/img/shred-a-bunch.webp" width="920" height="430" loading="lazy" alt="Shred-A-Bunch! key art: a red tractor ploughing through a zombie horde in a wheat field">
+            <span class="video__bar">
+              <img class="video__avatar" src="assets/img/portrait.webp" width="36" height="36" alt="">
+              <span class="video__meta">
+                <span class="video__title">Shred-A-Bunch! - Steam Next Fest Trailer | Wishlist Now!</span>
+                <span class="video__channel">Mehmet Hayri Çakır</span>
+              </span>
+            </span>
             <span class="video__play" aria-hidden="true"></span>
-            <span class="visually-hidden">Play the Shred-A-Bunch! trailer</span>
+            <span class="video__time" aria-hidden="true">1:00</span>
+            <span class="visually-hidden">Play video</span>
           </a>
         </div>
         <div class="project__body">
@@ -182,8 +190,16 @@
           <!-- Plays in place when clicked. Without JavaScript it is a plain link to YouTube. -->
           <a class="video" href="https://youtu.be/G4_RjlPjfU4" target="_blank" rel="noopener" data-youtube="G4_RjlPjfU4" data-title="Howl: Dialogue System for Unity">
             <img src="assets/img/howl-video.webp" width="1280" height="720" loading="lazy" alt="Howl running in Unity: a seated character in an interview room beside a transcript with a failed Empathy skill check">
+            <span class="video__bar">
+              <img class="video__avatar" src="assets/img/portrait.webp" width="36" height="36" alt="">
+              <span class="video__meta">
+                <span class="video__title">Howl: Dialogue System for Unity</span>
+                <span class="video__channel">Mehmet Hayri Çakır</span>
+              </span>
+            </span>
             <span class="video__play" aria-hidden="true"></span>
-            <span class="visually-hidden">Play the Howl demo video</span>
+            <span class="video__time" aria-hidden="true">1:30</span>
+            <span class="visually-hidden">Play video</span>
           </a>
         </div>
         <div class="project__body">
@@ -313,6 +329,9 @@
     document.querySelectorAll('a[data-youtube]').forEach(function (link) {
       link.addEventListener('click', function (event) {
         if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+        // YouTube rejects embeds in a page opened from disk (error 153).
+        // There the poster stays a plain link and opens YouTube instead.
+        if (location.protocol === 'file:') return;
         event.preventDefault();
         var frame = document.createElement('iframe');
         frame.className = 'video__frame';

@@ -21,6 +21,11 @@ repository root as is.
 
 Open `index.html` in a browser. No server needed.
 
+Opened this way, the video posters open YouTube in a new tab, because YouTube
+refuses to play inside a page loaded from disk (error 153). To see the videos
+play in place as they do on the published site, run `node preview.js` and open
+http://localhost:4000.
+
 ## Publish
 
 The repository must be named `mhmtckr27.github.io` and be public. Push to
