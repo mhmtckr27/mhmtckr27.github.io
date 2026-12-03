@@ -198,6 +198,24 @@ h1 {
   color: var(--accent-ink);
 }
 .btn--solid:hover { color: var(--accent-ink); filter: brightness(1.1); }
+.btn--sm {
+  padding: 7px 15px;
+  font-size: 0.9rem;
+  border-color: var(--accent);
+}
+.btn--sm:hover {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
 
 .hero__photo {
   width: 100%;
@@ -283,6 +301,34 @@ h1 {
   object-fit: cover;
 }
 
+/* Click-to-play video poster */
+.video { display: block; position: relative; height: 100%; }
+.video__play {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 6px 24px rgb(0 0 0 / 0.45);
+  transition: scale 0.15s;
+}
+.video__play::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  translate: 3px 0;
+  width: 22px;
+  height: 26px;
+  background: var(--accent-ink);
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+.video:hover .video__play,
+.video:focus-visible .video__play { scale: 1.1; }
+.video__frame { display: block; width: 100%; height: 100%; border: 0; }
+
 .project__kind { margin-bottom: 10px; }
 .project h3 {
   font-size: clamp(1.45rem, 2.6vw, 1.85rem);
@@ -295,17 +341,16 @@ h1 {
 .tags li {
   font-family: var(--mono);
   font-size: 0.76rem;
-  padding: 3px 10px;
-  border-radius: 999px;
+  padding: 3px 9px;
+  border-radius: 6px;
   background: var(--tag);
 }
 
 .project__links {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 22px;
+  gap: 8px;
   margin: 0;
-  font-weight: 600;
 }
 
 /* ── Experience ───────────────────────────────────────────── */
@@ -375,9 +420,8 @@ h1 {
 .contact__links {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 26px;
+  gap: 8px;
   margin-top: 26px;
-  font-weight: 600;
 }
 
 /* ── Footer ───────────────────────────────────────────────── */
@@ -409,7 +453,7 @@ h1 {
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .btn { transition: none; }
+  .btn, .video__play { transition: none; }
 }
 
 @media print {

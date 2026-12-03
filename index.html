@@ -70,6 +70,7 @@
         </p>
         <div class="actions">
           <a class="btn btn--solid" href="mailto:mehmethayricakir@gmail.com">Email me</a>
+          <a class="btn" href="assets/Mehmet-Hayri-Cakir-CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
           <a class="btn" href="https://www.linkedin.com/in/mehmethayricakir/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
           <a class="btn" href="https://github.com/mhmtckr27" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
         </div>
@@ -132,10 +133,14 @@
 
       <article class="project">
         <div class="project__media">
-          <img src="assets/img/shred-a-bunch.webp" width="920" height="430" loading="lazy" alt="Shred-A-Bunch! key art: a red tractor ploughing through a zombie horde in a wheat field">
+          <a class="video" href="https://youtu.be/vp9XhYsEKTw" target="_blank" rel="noopener" data-youtube="vp9XhYsEKTw" data-title="Shred-A-Bunch! Steam Next Fest trailer">
+            <img src="assets/img/shred-a-bunch.webp" width="920" height="430" loading="lazy" alt="Shred-A-Bunch! key art: a red tractor ploughing through a zombie horde in a wheat field">
+            <span class="video__play" aria-hidden="true"></span>
+            <span class="visually-hidden">Play the Shred-A-Bunch! trailer</span>
+          </a>
         </div>
         <div class="project__body">
-          <p class="project__kind">PC game · In development</p>
+          <p class="project__kind">PC game</p>
           <h3>Shred-A-Bunch!</h3>
           <p>
             A 3D action roguelite in the survivorslike, bullet heaven mould. You
@@ -145,7 +150,7 @@
           </p>
           <ul class="tags"><li>C#</li><li>Unity</li></ul>
           <p class="project__links">
-            <a href="https://store.steampowered.com/app/2376720/ShredABunch/" target="_blank" rel="noopener">Steam page <span aria-hidden="true">↗</span></a>
+            <a class="btn btn--sm" href="https://store.steampowered.com/app/2376720/ShredABunch/" target="_blank" rel="noopener">Steam page <span aria-hidden="true">↗</span></a>
           </p>
         </div>
       </article>
@@ -155,7 +160,7 @@
           <img src="assets/img/gaze.webp" width="1280" height="720" loading="lazy" alt="Gaze Inspector logo">
         </div>
         <div class="project__body">
-          <p class="project__kind">Unity tool · Open source · Released</p>
+          <p class="project__kind">Unity tool · Open source</p>
           <h3>Gaze Inspector</h3>
           <p>
             A custom inspector for Unity, driven by attributes instead of editor
@@ -166,18 +171,23 @@
           </p>
           <ul class="tags"><li>C#</li><li>Unity</li><li>Editor tooling</li></ul>
           <p class="project__links">
-            <a href="https://github.com/mhmtckr27/Gaze-Inspector" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
-            <a href="https://assetstore.unity.com/packages/tools/gaze-inspector-1088927" target="_blank" rel="noopener">Asset Store <span aria-hidden="true">↗</span></a>
+            <a class="btn btn--sm" href="https://github.com/mhmtckr27/Gaze-Inspector" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+            <a class="btn btn--sm" href="https://assetstore.unity.com/packages/tools/gaze-inspector-1088927" target="_blank" rel="noopener">Asset Store <span aria-hidden="true">↗</span></a>
           </p>
         </div>
       </article>
 
       <article class="project">
         <div class="project__media">
-          <img src="assets/img/howl.webp" width="960" height="600" loading="lazy" alt="A Howl dialogue graph in Unity: choice nodes with conditions wired to lines of dialogue">
+          <!-- Plays in place when clicked. Without JavaScript it is a plain link to YouTube. -->
+          <a class="video" href="https://youtu.be/G4_RjlPjfU4" target="_blank" rel="noopener" data-youtube="G4_RjlPjfU4" data-title="Howl: Dialogue System for Unity">
+            <img src="assets/img/howl-video.webp" width="1280" height="720" loading="lazy" alt="Howl running in Unity: a seated character in an interview room beside a transcript with a failed Empathy skill check">
+            <span class="video__play" aria-hidden="true"></span>
+            <span class="visually-hidden">Play the Howl demo video</span>
+          </a>
         </div>
         <div class="project__body">
-          <p class="project__kind">Unity tool · In development</p>
+          <p class="project__kind">Unity tool</p>
           <h3>Howl Dialogue System</h3>
           <p>
             A modular dialogue system that covers many styles of conversation:
@@ -190,7 +200,7 @@
           </p>
           <ul class="tags"><li>C#</li><li>Unity</li><li>Editor tooling</li><li>Timeline</li></ul>
           <p class="project__links">
-            <a href="https://youtu.be/G4_RjlPjfU4" target="_blank" rel="noopener">Watch on YouTube <span aria-hidden="true">↗</span></a>
+            <a class="btn btn--sm" href="https://youtu.be/G4_RjlPjfU4" target="_blank" rel="noopener">Watch on YouTube <span aria-hidden="true">↗</span></a>
           </p>
         </div>
       </article>
@@ -200,7 +210,7 @@
           <img src="assets/img/gpu-instancing.svg" width="1280" height="720" loading="lazy" alt="Top-down diagram of GPU culling: instances inside the camera frustum are drawn at three levels of detail, instances outside it or behind an occluder are skipped">
         </div>
         <div class="project__body">
-          <p class="project__kind">Unity tool · In development</p>
+          <p class="project__kind">Unity tool</p>
           <h3>GPU Instancing Tool</h3>
           <p>
             A GPU-driven instancing renderer for Unity URP that draws
@@ -284,8 +294,9 @@
       <p class="contact__lead">The fastest way to reach me is email.</p>
       <a class="contact__mail" href="mailto:mehmethayricakir@gmail.com">mehmethayricakir@gmail.com</a>
       <ul class="contact__links">
-        <li><a href="https://www.linkedin.com/in/mehmethayricakir/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></li>
-        <li><a href="https://github.com/mhmtckr27" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></li>
+        <li><a class="btn btn--sm" href="https://www.linkedin.com/in/mehmethayricakir/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></li>
+        <li><a class="btn btn--sm" href="https://github.com/mhmtckr27" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></li>
+        <li><a class="btn btn--sm" href="assets/Mehmet-Hayri-Cakir-CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a></li>
       </ul>
     </section>
   </main>
@@ -295,5 +306,25 @@
       <p>© 2026 Mehmet Hayri Çakır</p>
     </div>
   </footer>
+
+  <script>
+    // Swap a video poster for the YouTube player on click, so nothing from
+    // YouTube loads until a visitor asks for it.
+    document.querySelectorAll('a[data-youtube]').forEach(function (link) {
+      link.addEventListener('click', function (event) {
+        if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+        event.preventDefault();
+        var frame = document.createElement('iframe');
+        frame.className = 'video__frame';
+        frame.src = 'https://www.youtube-nocookie.com/embed/' + link.dataset.youtube + '?autoplay=1&rel=0';
+        frame.title = link.dataset.title;
+        frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        frame.allowFullscreen = true;
+        frame.referrerPolicy = 'strict-origin-when-cross-origin';
+        link.replaceWith(frame);
+        frame.focus();
+      });
+    });
+  </script>
 </body>
 </html>

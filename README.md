@@ -10,6 +10,10 @@ repository root as is.
 - To add a project, copy one `<article class="project">` block and change the
   image, text, tags and links. Put the image in `assets/img/`. Any aspect ratio
   works, it is cropped to 16:9.
+- To replace the CV, overwrite `assets/Mehmet-Hayri-Cakir-CV.pdf` with the new
+  file under the same name.
+- A project image becomes a click-to-play YouTube video when it is wrapped in
+  `<a class="video" data-youtube="VIDEO_ID">`. See the Howl entry.
 - Colours and fonts are the variables at the top of `assets/style.css`. The
   dark theme follows the visitor's system setting.
 
